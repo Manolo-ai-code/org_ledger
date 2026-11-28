@@ -1,7 +1,7 @@
 ﻿name: org_ledger
-description: "OrgLedger â€” offline-first expense tracking, budgeting, and PDF liquidation for student organizations."
+description: "OrgLedger Ã¢â‚¬â€ offline-first expense tracking, budgeting, and PDF liquidation for student organizations."
 publish_to: 'none'
-version: 1.0.2+1
+version: 1.0.3+1
 
 environment:
   sdk: ^3.14.0
@@ -39,6 +39,7 @@ dependencies:
   intl: ^0.20.3
   crypto: ^3.0.7
   cupertino_icons: ^1.0.8
+  supabase_flutter: ^2.18.3
 
 dev_dependencies:
   flutter_test:
